@@ -1,0 +1,19 @@
+{
+  "name": "playwright_workspace_dec",
+  "version": "1.0.0",
+  "main": "index.js",
+ "scripts": {
+  "test": "playwright test",
+  "smoke": "playwright test --grep @smoke",
+  "ui": "playwright test tests/ui",
+  "api": "playwright test tests/api"
+    },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
